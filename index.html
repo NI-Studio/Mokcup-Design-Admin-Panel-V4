@@ -861,6 +861,188 @@
 
     .toast.show { opacity: 1; transform: translateY(0); }
 
+    /* ── Light Theme (Purity UI inspired) ── */
+    [data-theme="light"] {
+      --bg: #F4F7FE;
+      --bg-glow: radial-gradient(circle at 18% 12%, rgba(0, 117, 255, 0.06) 0%, rgba(244, 247, 254, 0) 45%);
+      --glass: #FFFFFF;
+      --glass-solid: #FFFFFF;
+      --glass-sub: #F1F5F9;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --ink: #0F172A;
+      --ink-2: #475569;
+      --ink-3: #64748B;
+      --cyan: #0075FF;
+      --green: #15803D;
+      --green-bg: #F0FDF4;
+      --green-br: #BBF7D0;
+      --amber: #B45309;
+      --amber-bg: #FFFBEB;
+      --amber-br: #FDE68A;
+      --red: #DC2626;
+      --red-bg: #FEF2F2;
+      --red-br: #FECACA;
+      --gauge-track: #E2E8F0;
+    }
+
+    [data-theme="light"] .sidebar {
+      background: #FFFFFF;
+      box-shadow: 2px 0 12px rgba(15, 23, 42, 0.03);
+    }
+
+    [data-theme="light"] .side-brand,
+    [data-theme="light"] .top-title,
+    [data-theme="light"] .top-crumb strong,
+    [data-theme="light"] .card-title,
+    [data-theme="light"] .kpi-val,
+    [data-theme="light"] .log-title,
+    [data-theme="light"] .portal-card-title,
+    [data-theme="light"] .mtab.active,
+    [data-theme="light"] .step-node.done .step-label,
+    [data-theme="light"] .step-node.current .step-label {
+      color: var(--ink);
+    }
+
+    [data-theme="light"] .side-divider {
+      background: linear-gradient(90deg, rgba(15,23,42,0) 0%, rgba(15,23,42,0.12) 50%, rgba(15,23,42,0) 100%);
+    }
+
+    [data-theme="light"] .side-link:hover {
+      background: #F8FAFC;
+      color: var(--ink);
+    }
+
+    [data-theme="light"] .side-link.active {
+      background: #EFF6FF;
+      color: var(--blue);
+    }
+
+    [data-theme="light"] .side-icon-box {
+      background: #F1F5F9;
+      color: var(--blue);
+    }
+
+    [data-theme="light"] .side-count {
+      background: #F1F5F9;
+      color: var(--ink-2);
+    }
+
+    [data-theme="light"] .portal-card {
+      background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFC 100%);
+      border-color: #BFDBFE;
+    }
+
+    [data-theme="light"] .topbar {
+      background: rgba(255, 255, 255, 0.88);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    [data-theme="light"] .top-search,
+    [data-theme="light"] .custom-select-trigger,
+    [data-theme="light"] .input,
+    [data-theme="light"] .tracker-meta,
+    [data-theme="light"] .stat-mini-box {
+      background: #F8FAFC;
+      color: var(--ink);
+    }
+
+    [data-theme="light"] .top-search input { color: var(--ink); }
+
+    [data-theme="light"] .global-search-dropdown,
+    [data-theme="light"] .custom-select-menu,
+    [data-theme="light"] .modal {
+      background: #FFFFFF;
+      box-shadow: 0 20px 44px rgba(15, 23, 42, 0.14);
+    }
+
+    [data-theme="light"] .search-group-title {
+      background: #F8FAFC;
+      color: var(--blue);
+    }
+
+    [data-theme="light"] .search-result-item:hover,
+    [data-theme="light"] .custom-select-opt:hover {
+      background: #EFF6FF;
+      color: var(--ink);
+    }
+
+    [data-theme="light"] .card {
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    [data-theme="light"] .welcome-card {
+      background: linear-gradient(127.09deg, #EFF6FF 12%, #FFFFFF 85%);
+    }
+
+    [data-theme="light"] .bars-dark {
+      background: #F8FAFC;
+    }
+
+    [data-theme="light"] .bar-pill {
+      background: #CBD5E1;
+    }
+
+    [data-theme="light"] .bar-pill.blue {
+      background: var(--blue);
+    }
+
+    [data-theme="light"] .btn-outline,
+    [data-theme="light"] .notif-btn,
+    [data-theme="light"] .page-btn {
+      background: #FFFFFF;
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    [data-theme="light"] .btn-outline:hover,
+    [data-theme="light"] .notif-btn:hover,
+    [data-theme="light"] .page-btn:hover:not(:disabled) {
+      background: #F1F5F9;
+      color: var(--ink);
+    }
+
+    [data-theme="light"] .page-btn.active {
+      background: var(--blue);
+      color: #FFFFFF;
+      border-color: var(--blue);
+    }
+
+    [data-theme="light"] tbody tr:hover {
+      background: #F8FAFC;
+    }
+
+    [data-theme="light"] .badge.grey {
+      background: #F1F5F9;
+      color: var(--ink-2);
+    }
+
+    [data-theme="light"] .badge.blue {
+      background: #EFF6FF;
+      color: var(--blue);
+      border-color: #BFDBFE;
+    }
+
+    [data-theme="light"] .step-node::before {
+      background: #E2E8F0;
+    }
+
+    [data-theme="light"] .step-node.done::before,
+    [data-theme="light"] .step-node.current::before {
+      background: var(--blue);
+    }
+
+    [data-theme="light"] .step-num {
+      background: #FFFFFF;
+      border-color: #CBD5E1;
+    }
+
+    [data-theme="light"] .step-node.current .step-num {
+      background: #EFF6FF;
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
     @media (max-width: 1100px) {
       .sidebar { display: none; }
       .topbar { left: 16px; right: 16px; }
@@ -982,6 +1164,10 @@
       <button class="btn btn-outline" onclick="runAutoCancelRule()">Run Auto-Cancel</button>
       <button class="btn btn-blue" onclick="openSimulateModal()">+ Simulate Order</button>
 
+      <button class="notif-btn" id="themeToggle" onclick="toggleTheme()" aria-label="Toggle dark or light theme" title="Switch Theme">
+        <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+
       <button class="notif-btn" onclick="switchView('orders', 'All Stamping Orders')" aria-label="Notifications">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
         <span class="notif-badge num" id="notifCount">2</span>
@@ -1048,9 +1234,9 @@
           <div style="font-size:12px; color:var(--ink-2);">1st-time &amp; repeat orders</div>
           <div class="gauge-wrap">
             <svg width="160" height="96" viewBox="0 0 160 96">
-              <path d="M 16 84 A 64 64 0 0 1 144 84" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="12" stroke-linecap="round"/>
+              <path d="M 16 84 A 64 64 0 0 1 144 84" fill="none" stroke="var(--gauge-track, rgba(255,255,255,0.1))" stroke-width="12" stroke-linecap="round"/>
               <path d="M 16 84 A 64 64 0 0 1 124 38" fill="none" stroke="#0075FF" stroke-width="12" stroke-linecap="round"/>
-              <text x="80" y="76" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="700" class="num">72%</text>
+              <text x="80" y="76" text-anchor="middle" fill="var(--ink)" font-size="24" font-weight="700" class="num">72%</text>
             </svg>
             <div style="font-size:12px; color:var(--ink-2);">Auto-account creation active</div>
           </div>
@@ -1594,7 +1780,7 @@
       document.getElementById('dashUsersList').innerHTML = activeUsers.slice(0, 4).map(u => `
         <div class="list-row">
           <div>
-            <div style="font-size:13px; font-weight:600; color:#fff;">${u.name}</div>
+            <div style="font-size:13px; font-weight:600; color:var(--ink);">${u.name}</div>
             <div style="font-size:11.5px; color:var(--ink-2);">${u.email} · ${u.origin}</div>
           </div>
           <span class="badge green">${u.pwState}</span>
@@ -1778,7 +1964,7 @@
       if (currentModalTab === 'overview') {
         body.innerHTML = `
           ${buildOrderTrackerHtml(o)}
-          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:12.5px; padding:10px 12px; background:rgba(6,11,38,0.65); border:1px solid var(--border); border-radius:var(--rad-sm);">
+          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:12.5px; padding:10px 12px; background:var(--glass-sub); border:1px solid var(--border); border-radius:var(--rad-sm);">
             <span>Email: <strong>${o.email}</strong></span>
             <span class="num">Duty: <strong>RM ${o.stampDuty.toFixed(2)}</strong> · Fee: <strong>RM ${o.processingFee.toFixed(2)}</strong></span>
           </div>
@@ -1963,6 +2149,24 @@
       toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
     }
 
+    // ── Dark / Light Theme Toggle ──
+    const sunSvg = '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+    const moonSvg = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('themeIcon').innerHTML = theme === 'light' ? moonSvg : sunSvg;
+      localStorage.setItem('estamp_admin_theme', theme);
+    }
+
+    function toggleTheme() {
+      const current = document.documentElement.getAttribute('data-theme') || 'dark';
+      const next = current === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      showToast(`Switched to ${next === 'light' ? 'Light' : 'Dark'} theme.`);
+    }
+
+    applyTheme(localStorage.getItem('estamp_admin_theme') || 'dark');
     renderAll();
   </script>
 </body>
